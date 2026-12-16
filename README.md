@@ -10,20 +10,20 @@
 
 ---
 
-## 📌 Contexto
+## Contexto
 
 Producto en desarrollo dentro de una sociedad, hoy en etapa de **piloto**. El código y los datos son privados.
 Este repositorio solo cuenta **qué problema resuelve y qué principios de diseño sigue**.
 
 ---
 
-## 🔧 El problema
+## El problema
 
 Electricistas, plomeros, gasistas y otros prestadores independientes trabajan solos o casi. La parte administrativa (presupuestar, registrar lo cobrado, emitir la factura, acordarse de qué se hizo en cada obra) les come horas que no cobran, y las herramientas existentes están pensadas para oficinas, no para alguien con el teléfono en la mano arriba de una escalera.
 
 ---
 
-## 🧠 Principios de diseño
+## Principios de diseño
 
 ### La IA propone, la persona confirma
 * El asistente **nunca guarda nada por su cuenta**. Cada cambio que sugiere queda como una propuesta pendiente, y el prestador la confirma con un botón.
@@ -45,7 +45,7 @@ Electricistas, plomeros, gasistas y otros prestadores independientes trabajan so
 
 ---
 
-## 🛠️ Stack
+## Stack
 
 | Capa | Tecnología |
 | :--- | :--- |
@@ -58,17 +58,14 @@ Electricistas, plomeros, gasistas y otros prestadores independientes trabajan so
 
 ---
 
-## ✅ Calidad
+## Calidad
 
 * **Más de 2.000 tests de backend**, incluidos tests de aislamiento entre tenants y tests que vigilan reglas de arquitectura.
 * Auditorías de seguridad periódicas antes de cada etapa.
 
 ---
 
-## 👤 Autora
+Merlina Cabrera | Ingeniera en Computación (UNLP)
 
-**Merlina Cabrera**
-Ingeniera en Computación (UNLP) · Full Stack Developer
-
-* 💼 LinkedIn: [linkedin.com/in/merlina-cabrera](https://www.linkedin.com/in/merlina-cabrera)
-* 🐙 GitHub: [@merlinaCabrera](https://github.com/merlinaCabrera)
+LinkedIn: [linkedin.com/in/merlina-cabrera](https://www.linkedin.com/in/merlina-cabrera)  
+GitHub: [@merlinaCabrera](https://github.com/merlinaCabrera)
